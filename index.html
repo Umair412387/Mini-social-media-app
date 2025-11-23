@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mini Social Media App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+<div class="container">
+  <h1>Mini Social Media</h1>
+
+  <!-- Auth Container -->
+  <div id="auth-container">
+    <div id="signup-form" class="auth-box">
+      <h2>Signup</h2>
+      <input type="text" id="signup-username" placeholder="Username">
+      <input type="email" id="signup-email" placeholder="Email">
+      <input type="password" id="signup-password" placeholder="Password">
+      <button id="signup-btn">Signup</button>
+      <p>Already have an account? <span id="show-login">Login</span></p>
+    </div>
+
+    <div id="login-form" class="auth-box" style="display:none;">
+      <h2>Login</h2>
+      <input type="email" id="login-email" placeholder="Email">
+      <input type="password" id="login-password" placeholder="Password">
+      <button id="login-btn">Login</button>
+      <p>Don't have an account? <span id="show-signup">Signup</span></p>
+    </div>
+  </div>
+
+  <!-- App Container -->
+  <div id="app-container" style="display:none;">
+    <div class="top-bar">
+      <button id="logout-btn" class="btn">Logout</button>
+      <input type="text" id="search-bar" placeholder="Search posts...">
+      <select id="sort-filter">
+        <option value="latest">Latest First</option>
+        <option value="oldest">Oldest First</option>
+      </select>
+    </div>
+
+    <!-- Create Post -->
+    <div id="create-post" class="post-box">
+      <textarea id="post-text" placeholder="What's on your mind?"></textarea>
+      <input type="text" id="post-image" placeholder="Image URL (optional)">
+      <button id="post-btn" class="btn post-btn">Post</button>
+    </div>
+
+    <!-- Posts Feed -->
+    <div id="feed"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
